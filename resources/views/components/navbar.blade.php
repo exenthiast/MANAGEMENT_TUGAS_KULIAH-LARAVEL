@@ -1,5 +1,5 @@
 <nav class="top-navbar">
-    <button type="button" id="sidebarCollapse" class="btn btn-sidebar-toggle">
+    <button type="button" id="sidebarToggle" class="btn btn-light">
         <i class="fas fa-bars"></i>
     </button>
     <div class="user-dropdown">

@@ -8,13 +8,13 @@
     <link rel="stylesheet" href="{{ asset('assets/css/home.css') }}">
 </head>
 <body>
-    <div class="app-container">
+    <div class="app-comntainer">
         @include('components.sidebar')
 
-        <div class="main-content">
+        <div id="content-wrapper " class="flex-grow-1">
             @include('components.navbar')
 
-            <div class="content-body">
+            <div class="content-fluid p-4">
                 @yield('content')
             </div>
         </div>

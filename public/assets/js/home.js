@@ -1,7 +1,7 @@
 document.addEventListener('DOMContentLoaded', function () {
             const sidebar = document.getElementById('sidebar');
             const mainContent = document.getElementById('main-content');
-            const toggleButton = document.getElementById('sidebarCollapse');
+            const toggleButton = document.getElementById('sidebarToggle');
             const toggleIcon = toggleButton.querySelector('i');
 
             if (!sidebar || !mainContent || !toggleButton) {
@@ -28,7 +28,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
             document.addEventListener('click', function (e) {
                 if (window.innerWidth <= 768 && sidebar.classList.contains('mobile-active') &&
-                    !e.target.closest('#sidebar') && !e.target.closest('#sidebarCollapse')) {
+                    !e.target.closest('#sidebar') && !e.target.closest('#sidebarToggle')) {
                     sidebar.classList.remove('mobile-active');
                     toggleIcon.classList.remove('fa-times');
                     toggleIcon.classList.add('fa-bars');

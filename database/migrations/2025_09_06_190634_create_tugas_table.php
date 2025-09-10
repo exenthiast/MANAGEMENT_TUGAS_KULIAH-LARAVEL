@@ -13,15 +13,13 @@ return new class extends Migration
     {
         Schema::create('tugas', function (Blueprint $table) {
             $table->id();
-            $table->unsignedBigInteger('id_user');
+            $table->unsignedBigInteger('id_user');   // relasi ke users
+            $table->unsignedBigInteger('id_mk');     // relasi ke mata_kuliah
             $table->string('judul');
             $table->text('deskripsi')->nullable();
             $table->enum('status', ['selesai', 'belum'])->default('belum');
-            $table->unsignedBigInteger('id_mk');
-            $table->foreign('id_mk')->references('id')->on('mata_kuliah')->onDelete('cascade');
+            $table->date('deadline')->nullable();
             $table->timestamps();
-
-            $table->foreign('id_user')->references('id')->on('users')->onDelete('cascade');
         });
     }
 

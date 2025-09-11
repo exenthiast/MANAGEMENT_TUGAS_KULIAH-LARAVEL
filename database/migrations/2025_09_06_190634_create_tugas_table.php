@@ -13,8 +13,8 @@ return new class extends Migration
     {
         Schema::create('tugas', function (Blueprint $table) {
             $table->id();
-            $table->unsignedBigInteger('id_user');   // relasi ke users
-            $table->unsignedBigInteger('id_mk');     // relasi ke mata_kuliah
+            $table->unsignedBigInteger('id_user');   
+            $table->unsignedBigInteger('id_mk');     
             $table->string('judul');
             $table->text('deskripsi')->nullable();
             $table->enum('status', ['selesai', 'belum'])->default('belum');
